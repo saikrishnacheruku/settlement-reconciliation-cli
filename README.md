@@ -2,6 +2,8 @@
 
 Compare an internal ledger with a bank export by transaction reference. The CLI streams a CSV of exceptions to standard output and prints counts to standard error. It leaves both input files unchanged.
 
+This AI-assisted portfolio demo explores streaming reconciliation and decimal arithmetic as a learning exercise.
+
 ## Run locally
 
 The project targets Java 21 and was tested with JDK 25 and Maven 3.9.12. From the project root in PowerShell, run the commands below. The offline build requires cached Maven plugins and dependencies. For a first build with an empty cache and network access, omit `-o`.
