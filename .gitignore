@@ -1,0 +1,13 @@
+target/
+.idea/
+*.iml
+.vscode/
+data/
+*.log
+.env
+.env.*
+*.jar
+*.class
+*.csv
+!examples/ledger.csv
+!examples/bank.csv
